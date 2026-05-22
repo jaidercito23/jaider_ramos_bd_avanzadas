@@ -1,0 +1,18 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="root">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="row" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DEPARTMENT_ID" type="xs:integer"/>
+              <xs:element name="DEPARTMENT_NAME" type="xs:string"/>
+              <xs:element name="MANAGER_ID" type="xs:integer" minOccurs="0"/>
+              <xs:element name="LOCATION_ID" type="xs:integer"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
